@@ -1,0 +1,129 @@
+.footer {
+  background: #050811;
+  border-top: 1px solid var(--border-subtle);
+  padding: 4rem 0 2.5rem 0;
+  position: relative;
+}
+
+.footerContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.footerTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.footerBrand {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.brandBadge {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, rgba(248, 0, 0, 0.2) 0%, rgba(26, 38, 70, 0.6) 100%);
+  border: 1px solid rgba(248, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-heading);
+  font-weight: 900;
+  font-size: 0.95rem;
+  color: #FFFFFF;
+}
+
+.brandTitle {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-highlight);
+  line-height: 1.2;
+}
+
+.brandSubtitle {
+  font-size: 0.75rem;
+  color: #FF7070;
+  font-weight: 500;
+}
+
+.footerLinks {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.footerLink, .footerLinkBtn {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-family: var(--font-body);
+  transition: var(--transition-fast);
+  text-decoration: none;
+}
+
+.footerLink:hover, .footerLinkBtn:hover {
+  color: var(--text-highlight);
+}
+
+.backToTopBtn {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: var(--transition-fast);
+}
+
+.backToTopBtn:hover {
+  background: rgba(248, 0, 0, 0.2);
+  color: #FF7070;
+  border-color: rgba(248, 0, 0, 0.4);
+  transform: translateY(-3px);
+}
+
+.footerBottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(148, 163, 184, 0.08);
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+}
+
+.copyright {
+  color: var(--text-muted);
+}
+
+.techCredit {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--accent-cyan);
+}
+
+@media (max-width: 768px) {
+  .footerTop {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .footerLinks {
+    gap: 1rem;
+  }
+}
